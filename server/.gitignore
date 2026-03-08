@@ -1,0 +1,19 @@
+# Entorno — NUNCA subir a GitHub
+.env
+.env.local
+.env.production
+
+# Dependencias
+node_modules/
+
+# Compilado
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema
+.DS_Store
+Thumbs.db
